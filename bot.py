@@ -8,8 +8,8 @@ from telegram.ext import (
 )
 
 # 🔑 Tokens 
-TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
-REMOVE_BG_API_KEY = os.getenv("REMOVE_BG_API_KEY")
+TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN8364921518:AAEbd4IiBmWGnR_SXO4pcxm1IYHYRhrRH4A")
+REMOVE_BG_API_KEY = os.getenv("REMOVE_BG_API_KEYhqPBwxJQzQC2ChvymjFfFQaN")
 
 # ✅ Required channel(s)
 FORCE_JOIN_CHANNELS = ["@plusbotz", "@EarnMoneyTips_Official", "@Budget_Deals_Bazaar"]
