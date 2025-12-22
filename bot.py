@@ -8,7 +8,7 @@ from telegram.ext import (
 )
 
 # 🔑 Tokens 
-TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN8364921518:AAEbd4IiBmWGnR_SXO4pcxm1IYHYRhrRH4A")
+TELEGRAM_BOT_TOKEN = os.OT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN8097465283:AAGMkdgl3HCR-t2GlEgOjzRWQnsL19KepRg
 REMOVE_BG_API_KEY = os.getenv("REMOVE_BG_API_KEYhqPBwxJQzQC2ChvymjFfFQaN")
 
 # ✅ Required channel(s)
